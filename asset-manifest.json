@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "./static/css/main.28f7b1f3.css",
+    "main.js": "./static/js/main.ccf87fa3.js",
+    "static/js/453.aced0322.chunk.js": "./static/js/453.aced0322.chunk.js",
+    "static/media/babylon.png": "./static/media/babylon.05478b35db41841d5407.png",
+    "static/media/fury.png": "./static/media/fury.73c07b4b9ff40440d4a2.png",
+    "static/media/legends.png": "./static/media/legends.5d2626c7222adbaf52c6.png",
+    "static/media/bastards.png": "./static/media/bastards.74037e47f774b1d33e4e.png",
+    "static/media/father.png": "./static/media/father.28a221bf5ddabdc3ae08.png",
+    "static/media/monkeys.png": "./static/media/monkeys.ae559127b2ea5dc5c36a.png",
+    "static/media/predator1.png": "./static/media/predator1.1551e6153c1652357489.png",
+    "static/media/rambo1.png": "./static/media/rambo1.e93422c09915b9604d28.png",
+    "static/media/predator2.png": "./static/media/predator2.6cec27b1e26a1169a41c.png",
+    "static/media/mission2.png": "./static/media/mission2.3055c37c222a54960b58.png",
+    "static/media/rocky.png": "./static/media/rocky.db73774a8141f6237e5c.png",
+    "static/media/zorro.png": "./static/media/zorro.f82d8e0a217a9e00f82f.png",
+    "static/media/terminator.png": "./static/media/terminator.69f8d5ffb860b7cd0366.png",
+    "static/media/mission1.png": "./static/media/mission1.4f19342ba9c6d11183be.png",
+    "static/media/rambo2.png": "./static/media/rambo2.e5629b62d0faad19dd38.png",
+    "static/media/silence.png": "./static/media/silence.700bbeabe3818aa3847d.png",
+    "index.html": "./index.html",
+    "main.28f7b1f3.css.map": "./static/css/main.28f7b1f3.css.map",
+    "main.ccf87fa3.js.map": "./static/js/main.ccf87fa3.js.map",
+    "453.aced0322.chunk.js.map": "./static/js/453.aced0322.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.28f7b1f3.css",
+    "static/js/main.ccf87fa3.js"
+  ]
+}
